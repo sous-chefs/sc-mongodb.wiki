@@ -38,7 +38,7 @@ This is an ongoing issue to track the test kitchen state across the mongodb cook
 | mms-monitoring-agent-centos-65 | Vagrant | Passing | 2 tests passing - starts mms monitoring agent, sets sslRequireValidServerCertificates to false |
 | mms-backup-agent-ubuntu-1204 | Vagrant | Not Executed | |
 | mms-backup-agent-centos-70 | Vagrant | Not Executed | |
-| mms-backup-agent-centos-65 | Vagrant | Not Executed | |
+| mms-backup-agent-centos-65 | Vagrant | Passing | Two tests: starts mms backup agent, sets sslRequireValidServerCertificates to false |
 | user-management-ubuntu-1204 | Vagrant | Failing | [#48](https://github.com/chef-brigade/mongodb-cookbook/issues/48)  |
 | user-management-debian-720 | Vagrant | Failing | [#47](https://github.com/chef-brigade/mongodb-cookbook/issues/47)  |
 | user-management-centos-70 | Vagrant | Passing | Three tests: Start mongo, require authentication, create user |
