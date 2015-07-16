@@ -43,4 +43,4 @@ This is an ongoing issue to track the test kitchen state across the mongodb cook
 | user-management-debian-720 | Vagrant | Failing | [#47](https://github.com/chef-brigade/mongodb-cookbook/issues/47)  |
 | user-management-centos-70 | Vagrant | Passing | Three tests: Start mongo, require authentication, create user |
 | user-management-centos-65 | Vagrant | Passing | Three tests: Start mongo, require authentication, create user |
-| user-management-centos-510 | Vagrant | Not Executed | |
+| user-management-centos-510 | Vagrant | Passing | Three tests: Start mongo, require authentication, create user |
