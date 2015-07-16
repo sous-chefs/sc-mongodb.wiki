@@ -31,7 +31,7 @@ This is an ongoing issue to track the test kitchen state across the mongodb cook
 | mongos-ubuntu-1004 | Vagrant | Failing | [#61](https://github.com/chef-brigade/mongodb-cookbook/issues/61) |
 | mongos-debian-720 | Vagrant | Failing | [#62](https://github.com/chef-brigade/mongodb-cookbook/issues/62) |
 | mongos-centos-70 | Vagrant | Not Executed | [#63](https://github.com/chef-brigade/mongodb-cookbook/issues/63) |
-| mongos-centos-65 | Vagrant | Not Executed | |
+| mongos-centos-65 | Vagrant | Not Executed | [#64](https://github.com/chef-brigade/mongodb-cookbook/issues/64) |
 | mongos-centos-510 | Vagrant | Not Executed | |
 | mms-monitoring-agent-ubuntu-1204 | Vagrant | Not Executed | |
 | mms-monitoring-agent-centos-70 | Vagrant | Not Executed | |
