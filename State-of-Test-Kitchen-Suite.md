@@ -1,0 +1,46 @@
+This is an ongoing issue to track the test kitchen state across the mongodb cookbook.  As I get some time I will run these tests initially to get a view of where we stand. From there we can choose what tests to fix, enhance, remove etc...
+
+
+
+| Instance | Driver | State | Comments |
+| ------------ | -------- | ------- | ------- |
+| default-ubuntu-1204 |	Vagrant	| Passing | one test, checks mongo started |
+| default-ubuntu-1004 |	Vagrant	| Passing | one test, checks mongo started |
+| default-debian-720  |	Vagrant	| Passing | one test, checks mongo started |
+| default-centos-70	| Vagrant	| Passing | one test, checks mongo started |
+| default-centos-65	| Vagrant	| Passing | one test, checks mongo started |
+| default-centos-510 |	Vagrant	| Passing | one test, checks mongo started |
+| default-mongodb-org-repo-ubuntu-1204 | Vagrant | Failing | #49 |
+| default-mongodb-org-repo-ubuntu-1004 | Vagrant | Failing | #50 |
+| default-mongodb-org-repo-debian-720 | Vagrant | Failing | #51 |
+| default-mongodb-org-repo-centos-70 | Vagrant | Converging | No Tests |
+| default-mongodb-org-repo-centos-65 | Vagrant | Converging | No Tests |
+| default-mongodb-org-repo-centos-510 | Vagrant | Converging | No Tests |
+| replicaset-ubuntu-1204 | Vagrant | Failing | #52  |
+| replicaset-debian-720 | Vagrant | Failing | #53 Two tests: start mongo, replica set up(failing) |
+| replicaset-centos-70 | Vagrant | Failing | #54 |
+| replicaset-centos-65 | Vagrant | Not Executed | |
+| replicaset-centos-510 | Vagrant | Not Executed | |
+| configserver-ubuntu-1204 | Vagrant | Not Executed | |
+| configserver-ubuntu-1004 | Vagrant | Not Executed | |
+| configserver-debian-720 | Vagrant | Not Executed | |
+| configserver-centos-70 | Vagrant | Not Executed | |
+| configserver-centos-65 | Vagrant | Not Executed | |
+| configserver-centos-510 |Vagrant | Not Executed | |
+| mongos-ubuntu-1204 | Vagrant | Not Executed | |
+| mongos-ubuntu-1004 | Vagrant | Not Executed | |
+| mongos-debian-720 | Vagrant | Not Executed | |
+| mongos-centos-70 | Vagrant | Not Executed | |
+| mongos-centos-65 | Vagrant | Not Executed | |
+| mongos-centos-510 | Vagrant | Not Executed | |
+| mms-monitoring-agent-ubuntu-1204 | Vagrant | Not Executed | |
+| mms-monitoring-agent-centos-70 | Vagrant | Not Executed | |
+| mms-monitoring-agent-centos-65 | Vagrant | Not Executed | |
+| mms-backup-agent-ubuntu-1204 | Vagrant | Not Executed | |
+| mms-backup-agent-centos-70 | Vagrant | Not Executed | |
+| mms-backup-agent-centos-65 | Vagrant | Not Executed | |
+| user-management-ubuntu-1204 | Vagrant | Failing | #48  |
+| user-management-debian-720 | Vagrant | Failing | #47  |
+| user-management-centos-70 | Vagrant | Passing | Three tests: Start mongo, require authentication, create user |
+| user-management-centos-65 | Vagrant | Not Executed | |
+| user-management-centos-510 | Vagrant | Not Executed | |
