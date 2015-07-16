@@ -22,7 +22,7 @@ This is an ongoing issue to track the test kitchen state across the mongodb cook
 | replicaset-centos-65 | Vagrant | Failing | [#56](https://github.com/chef-brigade/mongodb-cookbook/issues/56) |
 | replicaset-centos-510 | Vagrant | Not Executed |  |
 | configserver-ubuntu-1204 | Vagrant | Failing | [#57](https://github.com/chef-brigade/mongodb-cookbook/issues/57) |
-| configserver-ubuntu-1004 | Vagrant | Not Executed | |
+| configserver-ubuntu-1004 | Vagrant | Failing | [#58](https://github.com/chef-brigade/mongodb-cookbook/issues/58) |
 | configserver-debian-720 | Vagrant | Not Executed | |
 | configserver-centos-70 | Vagrant | Not Executed | |
 | configserver-centos-65 | Vagrant | Not Executed | |
