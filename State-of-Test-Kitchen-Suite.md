@@ -27,7 +27,7 @@ This is an ongoing issue to track the test kitchen state across the mongodb cook
 | configserver-centos-70 | Vagrant | Passing | 1 test, start config server |
 | configserver-centos-65 | Vagrant | Failing | [#59](https://github.com/chef-brigade/mongodb-cookbook/issues/59) Converge Hangs |
 | configserver-centos-510 |Vagrant | Passing | 1 test, start config server |
-| mongos-ubuntu-1204 | Vagrant | Not Executed | |
+| mongos-ubuntu-1204 | Vagrant | Failing | [#60](https://github.com/chef-brigade/mongodb-cookbook/issues/60) |
 | mongos-ubuntu-1004 | Vagrant | Not Executed | |
 | mongos-debian-720 | Vagrant | Not Executed | |
 | mongos-centos-70 | Vagrant | Not Executed | |
