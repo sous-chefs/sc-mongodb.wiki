@@ -19,8 +19,8 @@ This is an ongoing issue to track the test kitchen state across the mongodb cook
 | replicaset-ubuntu-1204 | Vagrant | Failing | #52  |
 | replicaset-debian-720 | Vagrant | Failing | #53 Two tests: start mongo, replica set up(failing) |
 | replicaset-centos-70 | Vagrant | Failing | #54 |
-| replicaset-centos-65 | Vagrant | Not Executed | |
-| replicaset-centos-510 | Vagrant | Not Executed | |
+| replicaset-centos-65 | Vagrant | Failing | #56 |
+| replicaset-centos-510 | Vagrant | Not Executed |  |
 | configserver-ubuntu-1204 | Vagrant | Not Executed | |
 | configserver-ubuntu-1004 | Vagrant | Not Executed | |
 | configserver-debian-720 | Vagrant | Not Executed | |
