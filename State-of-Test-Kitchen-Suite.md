@@ -10,15 +10,15 @@ This is an ongoing issue to track the test kitchen state across the mongodb cook
 | default-centos-70	| Vagrant	| Passing | one test, checks mongo started |
 | default-centos-65	| Vagrant	| Passing | one test, checks mongo started |
 | default-centos-510 |	Vagrant	| Passing | one test, checks mongo started |
-| default-mongodb-org-repo-ubuntu-1204 | Vagrant | Failing | #49 |
-| default-mongodb-org-repo-ubuntu-1004 | Vagrant | Failing | #50 |
-| default-mongodb-org-repo-debian-720 | Vagrant | Failing | #51 |
+| default-mongodb-org-repo-ubuntu-1204 | Vagrant | Failing | [#49](https://github.com/chef-brigade/mongodb-cookbook/issues/49) |
+| default-mongodb-org-repo-ubuntu-1004 | Vagrant | Failing | [#50](https://github.com/chef-brigade/mongodb-cookbook/issues/50) |
+| default-mongodb-org-repo-debian-720 | Vagrant | Failing | [#51](https://github.com/chef-brigade/mongodb-cookbook/issues/51) |
 | default-mongodb-org-repo-centos-70 | Vagrant | Converging | No Tests |
 | default-mongodb-org-repo-centos-65 | Vagrant | Converging | No Tests |
 | default-mongodb-org-repo-centos-510 | Vagrant | Converging | No Tests |
-| replicaset-ubuntu-1204 | Vagrant | Failing | #52  |
-| replicaset-debian-720 | Vagrant | Failing | #53 Two tests: start mongo, replica set up(failing) |
-| replicaset-centos-70 | Vagrant | Failing | #54 |
+| replicaset-ubuntu-1204 | Vagrant | Failing | [#52](https://github.com/chef-brigade/mongodb-cookbook/issues/52)  |
+| replicaset-debian-720 | Vagrant | Failing | [#53](https://github.com/chef-brigade/mongodb-cookbook/issues/53) Two tests: start mongo, replica set up(failing) |
+| replicaset-centos-70 | Vagrant | Failing | [#54](https://github.com/chef-brigade/mongodb-cookbook/issues/54) |
 | replicaset-centos-65 | Vagrant | Failing | [#56](https://github.com/chef-brigade/mongodb-cookbook/issues/56) |
 | replicaset-centos-510 | Vagrant | Not Executed |  |
 | configserver-ubuntu-1204 | Vagrant | Not Executed | |
