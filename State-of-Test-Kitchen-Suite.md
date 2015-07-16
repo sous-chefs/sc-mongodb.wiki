@@ -39,8 +39,8 @@ This is an ongoing issue to track the test kitchen state across the mongodb cook
 | mms-backup-agent-ubuntu-1204 | Vagrant | Not Executed | |
 | mms-backup-agent-centos-70 | Vagrant | Not Executed | |
 | mms-backup-agent-centos-65 | Vagrant | Not Executed | |
-| user-management-ubuntu-1204 | Vagrant | Failing | #48  |
-| user-management-debian-720 | Vagrant | Failing | #47  |
+| user-management-ubuntu-1204 | Vagrant | Failing | [#48](https://github.com/chef-brigade/mongodb-cookbook/issues/48)  |
+| user-management-debian-720 | Vagrant | Failing | [#47](https://github.com/chef-brigade/mongodb-cookbook/issues/47)  |
 | user-management-centos-70 | Vagrant | Passing | Three tests: Start mongo, require authentication, create user |
 | user-management-centos-65 | Vagrant | Not Executed | |
 | user-management-centos-510 | Vagrant | Not Executed | |
