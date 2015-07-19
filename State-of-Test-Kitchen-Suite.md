@@ -21,7 +21,7 @@ This is an ongoing issue to track the test kitchen state across the mongodb cook
 | `replicaset-centos-70` | Vagrant | ![ERROR](http://i.imgur.com/hLLyhyU.png) | [#54](https://github.com/chef-brigade/mongodb-cookbook/issues/54) |
 | `replicaset-centos-65` | Vagrant | ![ERROR](http://i.imgur.com/hLLyhyU.png) | [#56](https://github.com/chef-brigade/mongodb-cookbook/issues/56) |
 | `replicaset-centos-510` | Vagrant | ![ERROR](http://i.imgur.com/hLLyhyU.png) | [#70](https://github.com/chef-brigade/mongodb-cookbook/issues/70) |
-| `configserver-ubuntu-1204` | Vagrant | ![ERROR](http://i.imgur.com/hLLyhyU.png) | [#57](https://github.com/chef-brigade/mongodb-cookbook/issues/57) |
+| `configserver-ubuntu-1204` | Vagrant | ![OK](http://i.imgur.com/BszDw0x.png) | 1 test, `start config server` |
 | `configserver-ubuntu-1004` | Vagrant | ![ERROR](http://i.imgur.com/hLLyhyU.png) | [#58](https://github.com/chef-brigade/mongodb-cookbook/issues/58) |
 | `configserver-debian-720` | Vagrant | ![OK](http://i.imgur.com/BszDw0x.png) | 1 test, `start config server` |
 | `configserver-centos-70` | Vagrant | ![OK](http://i.imgur.com/BszDw0x.png) | 1 test, `start config server` |
