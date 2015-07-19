@@ -11,7 +11,7 @@ This is an ongoing issue to track the test kitchen state across the mongodb cook
 | `default-centos-65` | Vagrant | ![OK](http://i.imgur.com/BszDw0x.png) | 1 test, `checks mongo started` |
 | `default-centos-510` | Vagrant | ![OK](http://i.imgur.com/BszDw0x.png) | 1 test, `checks mongo started` |
 | `default-mongodb-org-repo-ubuntu-1204` | Vagrant | ![WARNING](http://i.imgur.com/UmuKfJL.png) | No Tests |
-| `default-mongodb-org-repo-ubuntu-1004` | Vagrant | ![ERROR](http://i.imgur.com/hLLyhyU.png) | [#50](https://github.com/chef-brigade/mongodb-cookbook/issues/50) |
+| `default-mongodb-org-repo-ubuntu-1004` | Vagrant | ![WARNING](http://i.imgur.com/UmuKfJL.png) | No Tests |
 | `default-mongodb-org-repo-debian-720` | Vagrant | ![ERROR](http://i.imgur.com/hLLyhyU.png) | [#51](https://github.com/chef-brigade/mongodb-cookbook/issues/51) |
 | `default-mongodb-org-repo-centos-70` | Vagrant | ![WARNING](http://i.imgur.com/UmuKfJL.png) | No Tests |
 | `default-mongodb-org-repo-centos-65` | Vagrant | ![WARNING](http://i.imgur.com/UmuKfJL.png) | No Tests |
