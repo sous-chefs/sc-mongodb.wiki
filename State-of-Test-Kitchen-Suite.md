@@ -16,7 +16,7 @@ This is an ongoing issue to track the test kitchen state across the mongodb cook
 | `default-mongodb-org-repo-centos-70` | Vagrant | ![WARNING](http://i.imgur.com/UmuKfJL.png) | No Tests |
 | `default-mongodb-org-repo-centos-65` | Vagrant | ![WARNING](http://i.imgur.com/UmuKfJL.png) | No Tests |
 | `default-mongodb-org-repo-centos-510` | Vagrant | ![WARNING](http://i.imgur.com/UmuKfJL.png) | No Tests |
-| `replicaset-ubuntu-1204` | Vagrant | ![ERROR](http://i.imgur.com/hLLyhyU.png) | 2 tests, 1 passing `checks mongo started`, 1 failing `checks replicaset running` [#52](https://github.com/chef-brigade/mongodb-cookbook/issues/52)  |
+| `replicaset-ubuntu-1204` | Vagrant | ![ERROR](http://i.imgur.com/hLLyhyU.png) | [#52](https://github.com/chef-brigade/mongodb-cookbook/issues/52) 2 tests: 1 pass `start mongo`, 1 failure `replica set up` |
 | `replicaset-debian-720` | Vagrant | ![ERROR](http://i.imgur.com/hLLyhyU.png) | [#53](https://github.com/chef-brigade/mongodb-cookbook/issues/53) 2 tests: 1 pass `start mongo`, 1 failure `replica set up` |
 | `replicaset-centos-70` | Vagrant | ![ERROR](http://i.imgur.com/hLLyhyU.png) | [#54](https://github.com/chef-brigade/mongodb-cookbook/issues/54) |
 | `replicaset-centos-65` | Vagrant | ![ERROR](http://i.imgur.com/hLLyhyU.png) | [#56](https://github.com/chef-brigade/mongodb-cookbook/issues/56) |
