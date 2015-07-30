@@ -27,7 +27,7 @@ This is an ongoing issue to track the test kitchen state across the mongodb cook
 | `configserver-centos-70` | Vagrant | ![OK](http://i.imgur.com/BszDw0x.png) | 1 test, `start config server` |
 | `configserver-centos-65` | Vagrant | ![ERROR](http://i.imgur.com/hLLyhyU.png) | [#59](https://github.com/chef-brigade/mongodb-cookbook/issues/59) Converge Hangs |
 | `configserver-centos-510` | Vagrant | ![OK](http://i.imgur.com/BszDw0x.png) | 1 test, `start config server` |
-| `mongos-ubuntu-1204` | Vagrant | ![ERROR](http://i.imgur.com/hLLyhyU.png) | [#60](https://github.com/chef-brigade/mongodb-cookbook/issues/60) |
+| `mongos-ubuntu-1204` | Vagrant | ![OK](http://i.imgur.com/BszDw0x.png) |  |
 | `mongos-ubuntu-1004` | Vagrant | ![ERROR](http://i.imgur.com/hLLyhyU.png) | [#61](https://github.com/chef-brigade/mongodb-cookbook/issues/61) |
 | `mongos-debian-720` | Vagrant | ![ERROR](http://i.imgur.com/hLLyhyU.png) | [#62](https://github.com/chef-brigade/mongodb-cookbook/issues/62) |
 | `mongos-centos-70` | Vagrant | ![ERROR](http://i.imgur.com/hLLyhyU.png) | [#63](https://github.com/chef-brigade/mongodb-cookbook/issues/63) |
